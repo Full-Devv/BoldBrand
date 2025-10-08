@@ -1,336 +1,1260 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Bold Brand — PR • Digital Marketing • Strategy</title>
-  <meta name="description" content="Bold Brand helps ambitious companies stand out with PR, digital marketing, communication, social media management & advertising, brand strategy and consulting." />
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <style>
-    :root{
-      --navy:#0a2342;        /* primary */
-      --navy-900:#081a31;
-      --navy-700:#13315c;
-      --navy-600:#1b3f73;
-      --sky:#77b6ea;         /* accent */
-      --cyan:#00c2ff;        /* accent 2 */
-      --sand:#f5f6f8;        /* soft bg */
-      --text:#1a1f2b;
-      --muted:#6b7280;
-      --white:#ffffff;
-      --ring:0 0 0 .15rem rgba(119,182,234,.45);
-      --shadow:0 10px 30px rgba(10,35,66,.18);
-      --radius:14px;
-    }
-    *{box-sizing:border-box}
-    html,body{margin:0;height:100%}
-    body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--text);background:var(--sand);line-height:1.55}
-    a{color:inherit;text-decoration:none}
-    img{max-width:100%;height:auto;display:block}
-    .container{max-width:1120px;margin:0 auto;padding:0 20px}
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BoldBrand Africa | PR, Digital Marketing & Brand Strategy</title>
+    <link rel="icon" type="image/png" href="images/Bold Brand Redifined 3.png">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
 
-    /* NAV */
-    .nav{position:sticky;top:0;z-index:50;background:linear-gradient( to bottom, rgba(10,35,66,.9), rgba(10,35,66,.75) );backdrop-filter:blur(10px);color:var(--white);}
-    .nav-inner{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
-    .brand{display:flex;align-items:center;gap:.65rem;font-weight:800;letter-spacing:.3px}
-    .brand-badge{inline-size:36px;block-size:36px;border-radius:10px;background:linear-gradient(135deg,var(--cyan),var(--sky));display:grid;place-items:center;box-shadow:0 6px 16px rgba(0,194,255,.3)}
-    .brand-badge svg{width:20px;height:20px;fill:#02203a}
-    .nav-links{display:flex;gap:1.2rem;align-items:center}
-    .nav-links a{opacity:.9}
-    .nav-links a:hover{opacity:1}
-    .nav-cta{padding:.6rem 1rem;border-radius:12px;background:var(--white);color:var(--navy);font-weight:700;box-shadow:var(--shadow)}
-    .menu-btn{display:none;background:transparent;border:0;color:var(--white)}
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #0a1628 0%, #1a2f4a 100%);
+            color: #ffffff;
+            line-height: 1.6;
+            transition: background 0.3s, color 0.3s;
+        }
 
-    /* HERO */
-    .hero{background: radial-gradient(1200px 400px at 70% -20%, rgba(0,194,255,.18), transparent 60%), linear-gradient(180deg,var(--navy),var(--navy-700));color:var(--white)}
-    .hero-inner{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;padding:72px 0 48px}
-    .eyebrow{display:inline-flex;gap:.5rem;align-items:center;padding:.35rem .6rem;border-radius:999px;background:rgba(255,255,255,.12);backdrop-filter:blur(4px);font-weight:600}
-    .eyebrow span{inline-size:.5rem;block-size:.5rem;background:linear-gradient(135deg,var(--cyan),var(--sky));border-radius:999px;display:inline-block}
-    .hero h1{font-size:clamp(32px,5vw,52px);line-height:1.08;margin:14px 0}
-    .hero p{opacity:.95;font-size:1.05rem}
-    .cta-row{margin-top:28px;display:flex;gap:14px;flex-wrap:wrap}
-    .btn{display:inline-flex;align-items:center;gap:.6rem;padding:.9rem 1.2rem;border-radius:14px;font-weight:700;border:1px solid transparent;cursor:pointer}
-    .btn-primary{background:linear-gradient(135deg,var(--cyan),var(--sky));color:#03203c}
-    .btn-outline{border-color:rgba(255,255,255,.4);color:var(--white)}
-    .kpis{margin-top:40px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-    .kpi{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);padding:16px;border-radius:14px;text-align:center}
-    .kpi h3{margin:0;font-size:1.6rem}
-    .kpi p{margin:.25rem 0 0;opacity:.85}
-    .hero-card{align-self:center;background:#0b2a50;border:1px solid rgba(255,255,255,.08);padding:22px;border-radius:18px;box-shadow:var(--shadow)}
-    .hero-card ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
-    .hero-card li{display:flex;gap:.6rem;align-items:flex-start}
-    .tick{width:18px;height:18px;border-radius:5px;background:linear-gradient(135deg,var(--cyan),var(--sky));display:grid;place-items:center;flex:0 0 18px}
-    .tick svg{width:12px;height:12px;fill:#03203c}
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
 
-    /* SECTION */
-    section{padding:72px 0}
-    .section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:28px}
-    .section-head h2{font-size:clamp(26px,3.6vw,36px);margin:0;color:var(--navy)}
-    .muted{color:var(--muted)}
+        /* Header & Navigation */
+        header {
+            background: rgba(10, 22, 40, 0.95);
+            backdrop-filter: blur(10px);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 20px rgba(0, 0, 0, 0.3);
+            transition: background 0.3s;
+        }
 
-    /* SERVICES */
-    .grid{display:grid;gap:18px}
-    .grid-3{grid-template-columns:repeat(3,minmax(0,1fr))}
-    .service{background:var(--white);border:1px solid #e9edf3;border-radius:16px;padding:18px 18px 20px;box-shadow:0 6px 20px rgba(3,14,29,.06);transition:transform .25s ease, box-shadow .25s ease}
-    .service:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(3,14,29,.12)}
-    .service h3{margin:8px 0 6px;color:var(--navy-600)}
-    .badge{display:inline-block;font-size:.75rem;padding:.25rem .5rem;border-radius:999px;background:#eef6ff;color:#0a3b7a;border:1px solid #d8e9ff}
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.5rem 0;
+        }
 
-    /* PROCESS */
-    .steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
-    .step{background:linear-gradient(180deg,#ffffff,#f7fafc);border:1px solid #e7ecf4;border-radius:16px;padding:16px}
-    .step .num{width:32px;height:32px;border-radius:9px;background:linear-gradient(135deg,var(--cyan),var(--sky));display:grid;place-items:center;font-weight:800;color:#03203c}
+        .logo {
+            height: 100px;
+            width: auto;
+            object-fit: contain;
+            display: block;
+            filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.3));
+        }
 
-    /* CONTACT */
-    .contact{background:linear-gradient(180deg,#ffffff,#f6f8fb);border-top:1px solid #edf0f6}
-    .contact-wrap{display:grid;grid-template-columns:1fr 1fr;gap:22px}
-    form{background:#ffffff;border:1px solid #e7ecf4;border-radius:16px;padding:18px;box-shadow:0 6px 20px rgba(3,14,29,.06)}
-    label{display:block;font-weight:600;margin:8px 0 6px}
-    input,select,textarea{width:100%;padding:12px 12px;border:1px solid #d9e1ee;border-radius:12px;background:#fbfcfe;font:inherit}
-    input:focus,select:focus,textarea:focus{outline:none;box-shadow:var(--ring);border-color:#b8d8f7}
-    textarea{min-height:120px;resize:vertical}
-    .hint{font-size:.85rem;color:var(--muted)}
-    .submit{margin-top:10px}
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+            align-items: center;
+        }
 
-    /* FOOTER */
-    .footer{background:var(--navy-900);color:#d6deee;padding:28px 0}
-    .footer a{color:#d6deee}
+        .nav-links a {
+            color: #ffffff;
+            text-decoration: none;
+            transition: color 0.3s;
+            font-weight: 500;
+        }
 
-    /* UTILS */
-    .hide{display:none}
+        .nav-links a:hover {
+            color: #00d4ff;
+        }
 
-    /* RESPONSIVE */
-    @media (max-width: 980px){
-      .hero-inner{grid-template-columns:1fr}
-      .kpis{grid-template-columns:repeat(3,1fr)}
-      .steps{grid-template-columns:repeat(2,1fr)}
-      .contact-wrap{grid-template-columns:1fr}
-    }
-    @media (max-width: 720px){
-      .grid-3{grid-template-columns:1fr}
-      .kpis{grid-template-columns:repeat(2,1fr)}
-      .nav-links{display:none}
-      .menu-btn{display:inline-flex}
-    }
-  </style>
+        .theme-toggle {
+            background: rgba(0, 212, 255, 0.2);
+            border: 1px solid rgba(0, 212, 255, 0.3);
+            color: #ffffff;
+            cursor: pointer;
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            font-size: 1.2rem;
+            transition: all 0.3s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .theme-toggle:hover {
+            background: rgba(0, 212, 255, 0.3);
+            transform: scale(1.05);
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding-top: 80px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(0, 212, 255, 0.15), transparent);
+            border-radius: 50%;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            animation: pulse 4s ease-in-out infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: translate(-50%, -50%) scale(1); }
+            50% { transform: translate(-50%, -50%) scale(1.1); }
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 900px;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1.5rem;
+            background: linear-gradient(135deg, #ffffff, #00d4ff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            line-height: 1.2;
+        }
+
+        .hero p {
+            font-size: 1.3rem;
+            margin-bottom: 2.5rem;
+            color: #b0c4de;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 1.5rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .cta-button {
+            display: inline-block;
+            padding: 1rem 2.5rem;
+            background: linear-gradient(135deg, #00d4ff, #0099cc);
+            color: #ffffff;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            transition: transform 0.3s, box-shadow 0.3s;
+            box-shadow: 0 4px 15px rgba(0, 212, 255, 0.3);
+        }
+
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 25px rgba(0, 212, 255, 0.5);
+        }
+
+        .cta-button.secondary {
+            background: transparent;
+            border: 2px solid #00d4ff;
+        }
+
+        /* About Section */
+        .about {
+            padding: 6rem 0;
+            background: rgba(255, 255, 255, 0.02);
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            color: #00d4ff;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            font-size: 1.2rem;
+            color: #b0c4de;
+            margin-bottom: 3rem;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .about-content {
+            max-width: 900px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .about-text {
+            font-size: 1.1rem;
+            color: #e0e6ed;
+            margin-bottom: 3rem;
+            line-height: 1.8;
+        }
+
+        .mission-vision {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .mv-card {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 2rem;
+            border-radius: 15px;
+            border: 1px solid rgba(0, 212, 255, 0.1);
+            text-align: left;
+        }
+
+        .mv-card h3 {
+            color: #00d4ff;
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+        }
+
+        .mv-card p {
+            color: #b0c4de;
+            line-height: 1.8;
+        }
+
+        .values {
+            margin-top: 3rem;
+            text-align: center;
+        }
+
+        .values h3 {
+            color: #00d4ff;
+            margin-bottom: 1.5rem;
+            font-size: 1.8rem;
+        }
+
+        .values-list {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+            font-size: 1.2rem;
+            color: #e0e6ed;
+        }
+
+        .values-list span {
+            padding: 0.5rem 1.5rem;
+            background: rgba(0, 212, 255, 0.1);
+            border-radius: 30px;
+            border: 1px solid rgba(0, 212, 255, 0.2);
+        }
+
+        /* Services Section */
+        .services {
+            padding: 6rem 0;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .service-card {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 2.5rem;
+            border-radius: 15px;
+            transition: transform 0.3s, background 0.3s;
+            border: 1px solid rgba(0, 212, 255, 0.1);
+            text-align: left;
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            background: rgba(0, 212, 255, 0.1);
+            border-color: rgba(0, 212, 255, 0.3);
+        }
+
+        .service-number {
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, #00d4ff, #0099cc);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            font-weight: bold;
+            margin-bottom: 1.5rem;
+        }
+
+        .service-card h3 {
+            color: #00d4ff;
+            margin-bottom: 1rem;
+            font-size: 1.4rem;
+        }
+
+        .service-card p {
+            color: #b0c4de;
+            line-height: 1.8;
+        }
+
+        /* Why Choose Section */
+        .why-choose {
+            padding: 6rem 0;
+            background: rgba(255, 255, 255, 0.02);
+        }
+
+        .why-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .why-item {
+            display: flex;
+            gap: 1rem;
+            background: rgba(255, 255, 255, 0.05);
+            padding: 2rem;
+            border-radius: 15px;
+            border: 1px solid rgba(0, 212, 255, 0.1);
+            transition: transform 0.3s;
+        }
+
+        .why-item:hover {
+            transform: translateY(-5px);
+            background: rgba(0, 212, 255, 0.1);
+        }
+
+        .why-icon {
+            font-size: 2rem;
+            flex-shrink: 0;
+        }
+
+        .why-text h4 {
+            color: #00d4ff;
+            margin-bottom: 0.5rem;
+        }
+
+        .why-text p {
+            color: #b0c4de;
+            line-height: 1.6;
+        }
+
+        /* Portfolio Section */
+        .portfolio {
+            padding: 6rem 0;
+        }
+
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+
+        .portfolio-item {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 15px;
+            overflow: hidden;
+            transition: transform 0.3s;
+            border: 1px solid rgba(0, 212, 255, 0.1);
+        }
+
+        .portfolio-item:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 30px rgba(0, 212, 255, 0.2);
+        }
+
+        .portfolio-content {
+            padding: 2rem;
+        }
+
+        .portfolio-item h3 {
+            color: #00d4ff;
+            margin-bottom: 0.5rem;
+            font-size: 1.5rem;
+        }
+
+        .portfolio-item p {
+            color: #b0c4de;
+            margin-bottom: 1rem;
+            line-height: 1.6;
+        }
+
+        .portfolio-link {
+            display: inline-block;
+            color: #00d4ff;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        .portfolio-link:hover {
+            color: #ffffff;
+        }
+
+        /* Contact Section */
+        .contact {
+            padding: 6rem 0;
+            background: rgba(255, 255, 255, 0.02);
+        }
+
+        .contact-wrapper {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .contact-info-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .info-card {
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+            background: rgba(26, 47, 74, 0.6);
+            padding: 1.5rem;
+            border-radius: 12px;
+            border: 1px solid rgba(0, 212, 255, 0.2);
+        }
+
+        .info-icon {
+            width: 60px;
+            height: 60px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.8rem;
+            flex-shrink: 0;
+        }
+
+        .info-icon.phone {
+            background: rgba(0, 212, 255, 0.2);
+        }
+
+        .info-icon.email {
+            background: rgba(255, 107, 53, 0.2);
+        }
+
+        .info-details h4 {
+            color: #b0c4de;
+            font-size: 0.9rem;
+            margin-bottom: 0.3rem;
+            font-weight: normal;
+        }
+
+        .info-details a {
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .info-details a:hover {
+            color: #00d4ff;
+        }
+
+        .contact-form {
+            background: rgba(26, 47, 74, 0.4);
+            padding: 2.5rem;
+            border-radius: 15px;
+            border: 1px solid rgba(0, 212, 255, 0.1);
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .form-group.full-width {
+            grid-column: 1 / -1;
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            color: #e0e6ed;
+            margin-bottom: 0.5rem;
+            font-weight: 500;
+            font-size: 0.95rem;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            background: rgba(10, 22, 40, 0.6);
+            border: 1px solid rgba(0, 212, 255, 0.2);
+            border-radius: 8px;
+            padding: 0.9rem;
+            color: #ffffff;
+            font-size: 1rem;
+            transition: border-color 0.3s, background 0.3s;
+            font-family: inherit;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: #00d4ff;
+            background: rgba(10, 22, 40, 0.8);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        .form-group select {
+            cursor: pointer;
+        }
+
+        .checkbox-group {
+            margin-bottom: 2rem;
+        }
+
+        .checkbox-label {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            cursor: pointer;
+            color: #b0c4de;
+        }
+
+        .checkbox-label input[type="checkbox"] {
+            width: 18px;
+            height: 18px;
+            cursor: pointer;
+            accent-color: #00d4ff;
+        }
+
+        .submit-button {
+            width: 100%;
+            padding: 1.1rem;
+            background: linear-gradient(135deg, #ff6b35, #ff8555);
+            color: #ffffff;
+            border: none;
+            border-radius: 8px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: transform 0.3s, box-shadow 0.3s;
+            box-shadow: 0 4px 15px rgba(255, 107, 53, 0.3);
+        }
+
+        .submit-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 25px rgba(255, 107, 53, 0.5);
+        }
+
+        .submit-button:disabled {
+            opacity: 0.7;
+            cursor: not-allowed;
+        }
+
+        /* Modal Styles */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 2000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.7);
+            backdrop-filter: blur(5px);
+            align-items: center;
+            justify-content: center;
+        }
+
+        .modal.active {
+            display: flex;
+        }
+
+        .modal-content {
+            background: linear-gradient(135deg, #1a2f4a, #0a1628);
+            padding: 3rem;
+            border-radius: 20px;
+            text-align: center;
+            max-width: 500px;
+            border: 2px solid rgba(0, 212, 255, 0.3);
+            box-shadow: 0 10px 40px rgba(0, 212, 255, 0.2);
+            animation: modalSlideIn 0.4s ease-out;
+        }
+
+        @keyframes modalSlideIn {
+            from {
+                transform: translateY(-50px);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        .modal-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, #00d4ff, #0099cc);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3rem;
+            margin: 0 auto 1.5rem;
+            color: white;
+        }
+
+        .modal-content h3 {
+            color: #00d4ff;
+            margin-bottom: 1rem;
+            font-size: 1.8rem;
+        }
+
+        .modal-content p {
+            color: #b0c4de;
+            margin-bottom: 2rem;
+            line-height: 1.6;
+        }
+
+        .modal-button {
+            background: linear-gradient(135deg, #ff6b35, #ff8555);
+            color: white;
+            border: none;
+            padding: 1rem 2.5rem;
+            border-radius: 50px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s;
+            box-shadow: 0 4px 15px rgba(255, 107, 53, 0.3);
+        }
+
+        .modal-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 25px rgba(255, 107, 53, 0.5);
+        }
+
+        /* Form Messages */
+        .form-message {
+            padding: 1rem;
+            border-radius: 8px;
+            margin-bottom: 1.5rem;
+            font-weight: 500;
+            transition: opacity 0.3s;
+        }
+
+        .form-message.error {
+            background: rgba(255, 107, 53, 0.2);
+            border: 1px solid rgba(255, 107, 53, 0.3);
+            color: #ff6b35;
+        }
+
+        .field-error {
+            color: #ff6b35;
+            font-size: 0.85rem;
+            margin-top: 0.3rem;
+        }
+
+        /* Light Theme */
+        body.light-theme {
+            background: linear-gradient(135deg, #f0f4f8 0%, #d9e2ec 100%);
+            color: #1a2f4a;
+        }
+
+        body.light-theme header {
+            background: rgba(255, 255, 255, 0.95);
+        }
+
+        body.light-theme .nav-links a {
+            color: #1a2f4a;
+        }
+
+        body.light-theme .nav-links a:hover {
+            color: #00d4ff;
+        }
+
+        body.light-theme .hero h1 {
+            background: linear-gradient(135deg, #1a2f4a, #00d4ff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        body.light-theme .hero p,
+        body.light-theme .section-subtitle,
+        body.light-theme .about-text {
+            color: #4a5568;
+        }
+
+        body.light-theme .service-card,
+        body.light-theme .why-item,
+        body.light-theme .portfolio-item,
+        body.light-theme .mv-card {
+            background: rgba(255, 255, 255, 0.8);
+            border: 1px solid rgba(0, 212, 255, 0.2);
+        }
+
+        body.light-theme .service-card p,
+        body.light-theme .why-text p,
+        body.light-theme .portfolio-item p,
+        body.light-theme .mv-card p {
+            color: #4a5568;
+        }
+
+        body.light-theme .about,
+        body.light-theme .why-choose,
+        body.light-theme .contact {
+            background: rgba(0, 0, 0, 0.02);
+        }
+
+        body.light-theme .contact-form {
+            background: rgba(255, 255, 255, 0.6);
+        }
+
+        body.light-theme .form-group input,
+        body.light-theme .form-group select,
+        body.light-theme .form-group textarea {
+            background: rgba(255, 255, 255, 0.9);
+            border: 1px solid rgba(0, 212, 255, 0.3);
+            color: #1a2f4a;
+        }
+
+        body.light-theme .info-card {
+            background: rgba(255, 255, 255, 0.8);
+        }
+
+        body.light-theme .info-details h4 {
+            color: #4a5568;
+        }
+
+        body.light-theme .info-details a {
+            color: #1a2f4a;
+        }
+
+        body.light-theme footer {
+            background: rgba(255, 255, 255, 0.95);
+            color: #4a5568;
+        }
+
+        /* Footer */
+        footer {
+            background: rgba(10, 22, 40, 0.95);
+            text-align: center;
+            padding: 2rem 0;
+            color: #b0c4de;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .nav-links {
+                gap: 1rem;
+                font-size: 0.9rem;
+            }
+
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .hero p {
+                font-size: 1.1rem;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+
+            .cta-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .service-card, .why-item, .portfolio-item {
+                text-align: center;
+            }
+
+            .logo {
+                height: 70px;
+            }
+        }
+    </style>
 </head>
 <body>
-  <!-- NAV -->
-  <nav class="nav">
-    <div class="container nav-inner">
-      <a href="#" class="brand" aria-label="Bold Brand Home">
-        <span class="brand-badge" aria-hidden="true">
-          <svg viewBox="0 0 24 24"><path d="M5 3h8a6 6 0 0 1 0 12H5V3zm4 4v4h4a2 2 0 0 0 0-4H9zm-4 8h9a5 5 0 1 1 0 10H5v-10zm4 4v2h5a1 1 0 1 0 0-2H9z"/></svg>
-        </span>
-        <span>BOLD <span style="opacity:.85;font-weight:700">BRAND</span></span>
-      </a>
-      <button class="menu-btn" id="menuBtn" aria-label="Open Menu">
-        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
-      </button>
-      <div class="nav-links" id="navLinks">
-        <a href="#services">Services</a>
-        <a href="#process">Process</a>
-        <a href="#contact" class="nav-cta">Contact</a>
-      </div>
-    </div>
-  </nav>
+    <header>
+        <nav class="container">
+            <img src="images/Bold Brand Redifined 3.png" alt="BoldBrand Logo" class="logo">
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#why">Why Us</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><button id="themeToggle" class="theme-toggle"><span id="themeIcon">🌙</span></button></li>
+            </ul>
+        </nav>
+    </header>
 
-  <!-- HERO -->
-  <header class="hero" id="home">
-    <div class="container hero-inner">
-      <div>
-        <div class="eyebrow"><span></span>Strategic PR • Digital • Social</div>
-        <h1>We help bold brands stand out, connect, and grow.</h1>
-        <p>PR, digital marketing, communication strategy, social media management & advertising, brand strategy and consulting — tailored to your goals, powered by data, crafted with creativity.</p>
-        <div class="cta-row">
-          <a class="btn btn-primary" href="#contact">Start a Project</a>
-          <a class="btn btn-outline" href="#services">Explore Services</a>
+    <section id="home" class="hero">
+        <div class="hero-content container">
+            <h1>We help bold brands stand out, connect, and grow.</h1>
+            <p>From digital marketing to PR and social media, Bold Brand crafts strategies that spark engagement, elevate visibility, and build lasting brand power.</p>
+            <div class="cta-buttons">
+                <a href="#contact" class="cta-button">Get in Touch</a>
+                <a href="#services" class="cta-button secondary">Let's Build Your Brand</a>
+            </div>
         </div>
-        <div class="kpis" aria-label="Key stats">
-          <div class="kpi"><h3>+120</h3><p>Campaigns delivered</p></div>
-          <div class="kpi"><h3>4.8★</h3><p>Client satisfaction</p></div>
-          <div class="kpi"><h3>+300%</h3><p>Avg. engagement lift</p></div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Us</h2>
+            <div class="about-content">
+                <p class="about-text">
+                    Bold Brand is a creative PR and digital marketing agency dedicated to helping businesses build meaningful connections with their audiences. We believe every brand has a story worth telling — and we make sure the world hears it.
+                </p>
+                <p class="about-text">
+                    Our team brings together expertise in communication strategy, brand consulting, and digital storytelling to deliver measurable impact and long-term growth.
+                </p>
+
+                <div class="mission-vision">
+                    <div class="mv-card">
+                        <h3>Our Mission</h3>
+                        <p>To empower brands to communicate with confidence, creativity, and clarity in a connected world.</p>
+                    </div>
+                    <div class="mv-card">
+                        <h3>Our Vision</h3>
+                        <p>To be a trusted partner for forward-thinking brands that dare to stand out.</p>
+                    </div>
+                </div>
+
+                <div class="values">
+                    <h3>Core Values</h3>
+                    <div class="values-list">
+                        <span>Creativity</span>
+                        <span>Authenticity</span>
+                        <span>Collaboration</span>
+                        <span>Strategy</span>
+                        <span>Growth</span>
+                    </div>
+                </div>
+            </div>
         </div>
-      </div>
-      <aside class="hero-card" aria-label="Highlights">
-        <ul>
-          <li><span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg></span>Full‑funnel strategy: Awareness → Conversion → Advocacy</li>
-          <li><span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg></span>Social content, paid ads & influencer PR that resonates</li>
-          <li><span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg></span>Clear reporting with KPIs you actually care about</li>
-          <li><span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg></span>On‑brand messaging & creative that feels authentic</li>
-        </ul>
-      </aside>
+    </section>
+
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">Our Services</h2>
+            <p class="section-subtitle">Comprehensive solutions to elevate your brand and drive meaningful results</p>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-number">1</div>
+                    <h3>Public Relations (PR)</h3>
+                    <p>Build credibility and trust through media exposure, press releases, and influencer engagement that position your brand as an industry leader.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-number">2</div>
+                    <h3>Digital Marketing</h3>
+                    <p>From SEO to paid campaigns, we create data-driven digital strategies that attract, convert, and retain customers.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-number">3</div>
+                    <h3>Communication Strategy</h3>
+                    <p>Craft clear and powerful messaging that connects your brand story with the right audience at the right time.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-number">4</div>
+                    <h3>Social Media Management & Advertising</h3>
+                    <p>We manage your social media presence — from content creation and scheduling to paid ad campaigns that drive real results.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-number">5</div>
+                    <h3>Brand Strategy & Consulting</h3>
+                    <p>Define your brand identity, tone, and direction. Whether you're launching, rebranding, or scaling, we'll guide your growth with expert insights.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="why" class="why-choose">
+        <div class="container">
+            <h2 class="section-title">Why Choose Bold Brand</h2>
+            <div class="why-grid">
+                <div class="why-item">
+                    <div class="why-icon"></div>
+                    <div class="why-text">
+                        <h4>Strategic Thinking</h4>
+                        <p>Not just marketing noise — we deliver focused strategies that work</p>
+                    </div>
+                </div>
+                <div class="why-item">
+                    <div class="why-icon"></div>
+                    <div class="why-text">
+                        <h4>Creative Campaigns</h4>
+                        <p>Tailored to your unique audience and brand personality</p>
+                    </div>
+                </div>
+                <div class="why-item">
+                    <div class="why-icon"></div>
+                    <div class="why-text">
+                        <h4>Measurable Results</h4>
+                        <p>Track your success with data and insights you can trust</p>
+                    </div>
+                </div>
+                <div class="why-item">
+                    <div class="why-icon"></div>
+                    <div class="why-text">
+                        <h4>Personalized Support</h4>
+                        <p>Dedicated attention and partnership every step of the way</p>
+                    </div>
+                </div>
+                <div class="why-item">
+                    <div class="why-icon"></div>
+                    <div class="why-text">
+                        <h4>Industry Experience</h4>
+                        <p>Proven expertise across multiple industries and sectors</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <h2 class="section-title">Our Portfolio</h2>
+            <p class="section-subtitle">Brands we've helped grow and succeed</p>
+            <div class="portfolio-grid">
+                <div class="portfolio-item">
+                    <div class="portfolio-content">
+                        <h3>Bintas</h3>
+                        <p>A premium bag retailer delivering quality products to fashion-conscious customers.</p>
+                        <a href="https://www.instagram.com/bintas_bagshub" target="_blank" class="portfolio-link">View Project →</a>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <div class="portfolio-content">
+                        <h3>Linkarp</h3>
+                        <p>A dynamic events company creating memorable experiences and seamless event management.</p>
+                        <a href="https://www.tiktok.com/@linkarpe" target="_blank" class="portfolio-link">View Project →</a>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <div class="portfolio-content">
+                        <h3>Craftory</h3>
+                        <p>Marketing locally made Kenyan products and celebrating authentic craftsmanship.</p>
+                        <a href="https://craftoryllc.com" target="_blank" class="portfolio-link">View Project →</a>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <div class="portfolio-content">
+                        <h3>Digisolutions</h3>
+                        <p>An innovative automation company streamlining business processes through technology.</p>
+                        <a href="https://www.digisolutionsslns.com/" target="_blank" class="portfolio-link">View Project →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="section-subtitle">Ready to take your brand to the next level? Let's create something bold together.</p>
+            
+            <div class="contact-wrapper">
+                <div class="contact-info-cards">
+                    <div class="info-card">
+                        <div class="info-icon phone">📞</div>
+                        <div class="info-details">
+                            <h4>Call Us</h4>
+                            <a href="tel:+254755460146">+254 755 460 146</a>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon email">📧</div>
+                        <div class="info-details">
+                            <h4>Email</h4>
+                            <a href="mailto:africaboldbrand@gmail.com">africaboldbrand@gmail.com</a>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contactForm" action="https://formspree.io/f/mrbyajdk" method="POST">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="fullName">Full Name *</label>
+                            <input type="text" id="fullName" name="fullName" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="company">Company Name</label>
+                            <input type="text" id="company" name="company">
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="projectType">Project Type *</label>
+                            <select id="projectType" name="projectType" required>
+                                <option value="">Select project type</option>
+                                <option value="pr">Public Relations</option>
+                                <option value="digital-marketing">Digital Marketing</option>
+                                <option value="communication">Communication Strategy</option>
+                                <option value="social-media">Social Media Management</option>
+                                <option value="brand-strategy">Brand Strategy & Consulting</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="budget">Budget Range</label>
+                            <select id="budget" name="budget">
+                                <option value="">Select budget range</option>
+                                <option value="under-50k">Under KES 50,000</option>
+                                <option value="50k-100k">KES 50,000 - 100,000</option>
+                                <option value="100k-250k">KES 100,000 - 250,000</option>
+                                <option value="250k-500k">KES 250,000 - 500,000</option>
+                                <option value="500k-plus">KES 500,000+</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group full-width">
+                        <label for="message">Tell Us About Your Project *</label>
+                        <textarea id="message" name="message" rows="6" placeholder="Describe your project, goals, and how we can help you..." required></textarea>
+                    </div>
+
+                    <div class="form-group checkbox-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="newsletter" id="newsletter">
+                            <span>Send me marketing insights and case studies</span>
+                        </label>
+                    </div>
+
+                    <button type="submit" class="submit-button">Send Inquiry</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <div id="successModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-icon">✓</div>
+            <h3>Message Sent Successfully!</h3>
+            <p>Thank you for reaching out. We'll get back to you within 24 hours.</p>
+            <button onclick="closeModal()" class="modal-button">Close</button>
+        </div>
     </div>
-  </header>
 
-  <!-- SERVICES -->
-  <section id="services">
-    <div class="container">
-      <div class="section-head">
-        <h2>Services</h2>
-        <p class="muted">From strategy to execution — we’ve got you covered.</p>
-      </div>
-      <div class="grid grid-3">
-        <article class="service">
-          <span class="badge">PR</span>
-          <h3>Public Relations</h3>
-          <p>Media relations, press releases, thought leadership and influencer PR that build credibility and trust.</p>
-        </article>
-        <article class="service">
-          <span class="badge">Digital</span>
-          <h3>Digital Marketing</h3>
-          <p>Data‑driven campaigns across SEO, SEM, email and content to attract, convert and retain audiences.</p>
-        </article>
-        <article class="service">
-          <span class="badge">Comms</span>
-          <h3>Communication Strategy</h3>
-          <p>Messaging frameworks and brand voice guidelines that align teams and connect with your customers.</p>
-        </article>
-        <article class="service">
-          <span class="badge">Social</span>
-          <h3>Social Media Management</h3>
-          <p>Content calendars, community management and reporting — plus paid social ads for measurable growth.</p>
-        </article>
-        <article class="service">
-          <span class="badge">Ads</span>
-          <h3>Advertising</h3>
-          <p>Creative + media strategy for Meta, Google, TikTok & LinkedIn. Test, learn, scale — without wasting spend.</p>
-        </article>
-        <article class="service">
-          <span class="badge">Strategy</span>
-          <h3>Brand Strategy & Consulting</h3>
-          <p>Positioning, identity, tone and go‑to‑market roadmaps to launch, rebrand or scale with confidence.</p>
-        </article>
-      </div>
-    </div>
-  </section>
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 BoldBrand. All rights reserved. Empowering brands with bold strategies.</p>
+        </div>
+    </footer>
 
-  <!-- PROCESS -->
-  <section id="process">
-    <div class="container">
-      <div class="section-head">
-        <h2>How We Work</h2>
-        <p class="muted">A simple, collaborative, results‑driven process.</p>
-      </div>
-      <div class="steps">
-        <div class="step"><div class="num">1</div><h3>Discover</h3><p>Audit brand, audience and goals. Define KPIs and success metrics.</p></div>
-        <div class="step"><div class="num">2</div><h3>Plan</h3><p>Strategy, channel mix and content pillars — aligned with your objectives.</p></div>
-        <div class="step"><div class="num">3</div><h3>Create</h3><p>On‑brand creative, PR stories, and media plans that resonate.</p></div>
-        <div class="step"><div class="num">4</div><h3>Launch & Optimize</h3><p>Ship fast, learn faster. Report weekly, iterate monthly, scale what works.</p></div>
-      </div>
-    </div>
-  </section>
+    <script>
+        // Theme state (stored in variable instead of localStorage for Claude artifacts)
+        let isDarkTheme = true;
 
-  <!-- CONTACT -->
-  <section id="contact" class="contact">
-    <div class="container">
-      <div class="section-head">
-        <h2>Let’s Build Something Bold</h2>
-        <p class="muted">Call us on <strong>0755 460 146</strong> or send a message below.</p>
-      </div>
-      <div class="contact-wrap">
-        <form id="contactForm" novalidate>
-          <label for="name">Full Name</label>
-          <input id="name" name="name" placeholder="Jane Doe" required />
+        // Smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
 
-          <label for="email">Email</label>
-          <input id="email" name="email" type="email" placeholder="jane@brand.com" required />
+        // Header scroll effect
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            const currentScroll = window.pageYOffset;
+            
+            if (currentScroll > 100) {
+                header.style.background = 'rgba(10, 22, 40, 0.98)';
+            } else {
+                header.style.background = 'rgba(10, 22, 40, 0.95)';
+            }
+        });
 
-          <label for="service">Service</label>
-          <select id="service" name="service" required>
-            <option value="" selected disabled>Select a service</option>
-            <option>Public Relations</option>
-            <option>Digital Marketing</option>
-            <option>Communication Strategy</option>
-            <option>Social Media Management</option>
-            <option>Advertising</option>
-            <option>Brand Strategy & Consulting</option>
-          </select>
+        // Theme Toggle
+        const themeToggle = document.getElementById('themeToggle');
+        const themeIcon = document.getElementById('themeIcon');
+        const body = document.body;
 
-          <label for="message">Project Details</label>
-          <textarea id="message" name="message" placeholder="Tell us about your goals, timeline and budget…" required></textarea>
-          <p class="hint">We’ll reply within one business day.</p>
+        themeToggle.addEventListener('click', () => {
+            body.classList.toggle('light-theme');
+            isDarkTheme = !isDarkTheme;
+            
+            if (!isDarkTheme) {
+                themeIcon.textContent = '☀️';
+            } else {
+                themeIcon.textContent = '🌙';
+            }
+        });
 
-          <button class="btn btn-primary submit" type="submit">Send Message</button>
-          <p id="formOk" class="hint hide">Thanks! We’ll get back to you shortly.</p>
-          <p id="formErr" class="hint hide" style="color:#c62828">Something went wrong — please try again.</p>
-        </form>
-        <aside>
-          <div class="service" style="background:var(--navy);color:var(--white);border-color:transparent">
-            <h3 style="margin-top:0">Contact</h3>
-            <p><strong>Phone:</strong> 0755 460 146</p>
-            <p><strong>Email:</strong> info@boldbrand.co.ke</p>
-            <p><strong>Location:</strong> Nairobi, Kenya</p>
-            <hr style="border:none;border-top:1px solid rgba(255,255,255,.25);margin:12px 0">
-            <p>Follow us</p>
-            <p style="display:flex;gap:12px;flex-wrap:wrap">
-              <a href="#" aria-label="Instagram">Instagram</a>
-              <a href="#" aria-label="LinkedIn">LinkedIn</a>
-              <a href="#" aria-label="Facebook">Facebook</a>
-              <a href="#" aria-label="TikTok">TikTok</a>
-            </p>
-          </div>
-        </aside>
-      </div>
-    </div>
-  </section>
+        // Modal Functions
+        function showModal() {
+            const modal = document.getElementById('successModal');
+            modal.classList.add('active');
+        }
 
-  <footer class="footer">
-    <div class="container" style="display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center">
-      <p style="margin:0">© <span id="year"></span> Bold Brand. All rights reserved.</p>
-      <p style="margin:0">Built with strategy, fueled by creativity.</p>
-    </div>
-  </footer>
+        function closeModal() {
+            const modal = document.getElementById('successModal');
+            modal.classList.remove('active');
+        }
 
-  <script>
-    // Mobile menu toggle
-    const btn = document.getElementById('menuBtn');
-    const links = document.getElementById('navLinks');
-    btn?.addEventListener('click',()=>{
-      const isOpen = links.style.display === 'flex';
-      links.style.display = isOpen ? 'none' : 'flex';
-      links.style.flexDirection = 'column';
-      links.style.gap = '1rem';
-      links.style.background = 'rgba(10,35,66,.98)';
-      links.style.position='absolute';
-      links.style.top='56px';
-      links.style.right='20px';
-      links.style.padding='14px';
-      links.style.borderRadius='12px';
-      links.style.border='1px solid rgba(255,255,255,.1)';
-    });
+        // Close modal when clicking outside
+        document.getElementById('successModal').addEventListener('click', function(e) {
+            if (e.target === this) {
+                closeModal();
+            }
+        });
 
-    // Form validation + fake submit (swap with real endpoint)
-    const form = document.getElementById('contactForm');
-    const ok = document.getElementById('formOk');
-    const err = document.getElementById('formErr');
-    const emailRe = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        // Form handling
+        const form = document.getElementById('contactForm');
+        const submitButton = form.querySelector('.submit-button');
+        const originalButtonText = submitButton.textContent;
 
-    form?.addEventListener('submit', async (e)=>{
-      e.preventDefault();
-      ok.classList.add('hide');
-      err.classList.add('hide');
+        form.addEventListener('submit', async function(e) {
+            e.preventDefault();
+            
+            // Disable button and show loading state
+            submitButton.disabled = true;
+            submitButton.textContent = 'Sending...';
 
-      const data = Object.fromEntries(new FormData(form).entries());
-      if(!data.name || !emailRe.test(data.email||'') || !data.service || !data.message){
-        err.textContent = 'Please fill all fields correctly.';
-        err.classList.remove('hide');
-        return;
-      }
-      // simulate network
-      try{
-        await new Promise(r=>setTimeout(r,900));
-        ok.classList.remove('hide');
-        form.reset();
-      }catch{
-        err.classList.remove('hide');
-      }
-    });
+            // Get form data
+            const formData = new FormData(form);
 
-    // Year
-    document.getElementById('year').textContent = new Date().getFullYear();
-  </script>
+            try {
+                // Submit to Formspree
+                const response = await fetch(form.action, {
+                    method: 'POST',
+                    body: formData,
+                    headers: {
+                        'Accept': 'application/json'
+                    }
+                });
+
+                if (response.ok) {
+                    showModal();
+                    form.reset();
+                    // Reset field colors
+                    requiredInputs.forEach(input => {
+                        input.style.borderColor = 'rgba(0, 212, 255, 0.2)';
+                    });
+                } else {
+                    throw new Error('Form submission failed');
+                }
+            } catch (error) {
+                showMessage('Oops! Something went wrong. Please try again or email us directly at africaboldbrand@gmail.com', 'error');
+            } finally {
+                submitButton.disabled = false;
+                submitButton.textContent = originalButtonText;
+            }
+        });
+
+        // Show message function
+        function showMessage(message, type) {
+            const existingMessage = document.querySelector('.form-message');
+            if (existingMessage) {
+                existingMessage.remove();
+            }
+
+            const messageDiv = document.createElement('div');
+            messageDiv.className = `form-message ${type}`;
+            messageDiv.textContent = message;
+            
+            submitButton.parentNode.insertBefore(messageDiv, submitButton);
+
+            setTimeout(() => {
+                messageDiv.style.opacity = '0';
+                setTimeout(() => messageDiv.remove(), 300);
+            }, 8000);
+        }
+
+        // Real-time validation
+        const requiredInputs = form.querySelectorAll('[required]');
+        requiredInputs.forEach(input => {
+            input.addEventListener('blur', function() {
+                if (!this.value.trim()) {
+                    this.style.borderColor = 'rgba(255, 107, 53, 0.5)';
+                } else {
+                    this.style.borderColor = 'rgba(0, 212, 255, 0.4)';
+                }
+            });
+
+            input.addEventListener('input', function() {
+                if (this.value.trim()) {
+                    this.style.borderColor = 'rgba(0, 212, 255, 0.4)';
+                }
+            });
+        });
+
+        // Email validation
+        const emailInput = document.getElementById('email');
+        emailInput.addEventListener('blur', function() {
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (this.value && !emailRegex.test(this.value)) {
+                this.style.borderColor = 'rgba(255, 107, 53, 0.5)';
+                showFieldError(this, 'Please enter a valid email address');
+            } else if (this.value) {
+                this.style.borderColor = 'rgba(0, 212, 255, 0.4)';
+                removeFieldError(this);
+            }
+        });
+
+        function showFieldError(field, message) {
+            removeFieldError(field);
+            const errorDiv = document.createElement('div');
+            errorDiv.className = 'field-error';
+            errorDiv.textContent = message;
+            field.parentNode.appendChild(errorDiv);
+        }
+
+        function removeFieldError(field) {
+            const existingError = field.parentNode.querySelector('.field-error');
+            if (existingError) {
+                existingError.remove();
+            }
+        }
+    </script>
 </body>
 </html>
