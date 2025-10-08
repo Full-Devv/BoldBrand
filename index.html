@@ -20,6 +20,89 @@
             transition: background 0.3s, color 0.3s;
         }
 
+        /* Light Theme Styles */
+        body.light-theme {
+            background: linear-gradient(135deg, #f5f7fa 0%, #e8ecf1 100%);
+            color: #1a2f4a;
+        }
+
+        body.light-theme header {
+            background: rgba(255, 255, 255, 0.95);
+        }
+
+        body.light-theme .nav-links a {
+            color: #1a2f4a;
+        }
+
+        body.light-theme .nav-links a:hover {
+            color: #0099cc;
+        }
+
+        body.light-theme .hero::before {
+            background: radial-gradient(circle, rgba(0, 212, 255, 0.1), transparent);
+        }
+
+        body.light-theme .hero h1 {
+            background: linear-gradient(135deg, #1a2f4a, #0099cc);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        body.light-theme .hero p,
+        body.light-theme .section-subtitle,
+        body.light-theme .about-text,
+        body.light-theme .mv-card p,
+        body.light-theme .why-text p,
+        body.light-theme .service-card p,
+        body.light-theme .portfolio-item p {
+            color: #5a6c7d;
+        }
+
+        body.light-theme .about,
+        body.light-theme .why-choose,
+        body.light-theme .contact {
+            background: rgba(255, 255, 255, 0.3);
+        }
+
+        body.light-theme .service-card,
+        body.light-theme .mv-card,
+        body.light-theme .why-item,
+        body.light-theme .portfolio-item {
+            background: rgba(255, 255, 255, 0.6);
+            border-color: rgba(0, 212, 255, 0.2);
+        }
+
+        body.light-theme .service-card:hover,
+        body.light-theme .why-item:hover {
+            background: rgba(0, 212, 255, 0.1);
+        }
+
+        body.light-theme .contact-form {
+            background: rgba(255, 255, 255, 0.5);
+        }
+
+        body.light-theme .form-group input,
+        body.light-theme .form-group select,
+        body.light-theme .form-group textarea {
+            background: rgba(255, 255, 255, 0.8);
+            border-color: rgba(0, 212, 255, 0.3);
+            color: #1a2f4a;
+        }
+
+        body.light-theme .info-card {
+            background: rgba(255, 255, 255, 0.7);
+        }
+
+        body.light-theme .info-details a {
+            color: #1a2f4a;
+        }
+
+        body.light-theme footer {
+            background: rgba(255, 255, 255, 0.95);
+            color: #5a6c7d;
+        }
+
         .container {
             max-width: 1200px;
             margin: 0 auto;
@@ -50,14 +133,20 @@
             width: auto;
             object-fit: contain;
             display: block;
+            margin: 0;
             filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.3));
+        }
+
+        .nav-right {
+            display: flex;
+            align-items: center;
+            gap: 2rem;
         }
 
         .nav-links {
             display: flex;
             list-style: none;
             gap: 2rem;
-            align-items: center;
         }
 
         .nav-links a {
@@ -71,23 +160,61 @@
             color: #00d4ff;
         }
 
+        /* Theme Toggle Button */
         .theme-toggle {
             background: rgba(0, 212, 255, 0.2);
             border: 1px solid rgba(0, 212, 255, 0.3);
-            color: #ffffff;
-            cursor: pointer;
-            padding: 0.5rem 1rem;
-            border-radius: 20px;
-            font-size: 1.2rem;
-            transition: all 0.3s;
+            border-radius: 50%;
+            width: 45px;
+            height: 45px;
             display: flex;
             align-items: center;
             justify-content: center;
+            cursor: pointer;
+            transition: all 0.3s;
+            font-size: 1.3rem;
         }
 
         .theme-toggle:hover {
             background: rgba(0, 212, 255, 0.3);
-            transform: scale(1.05);
+            transform: scale(1.1);
+        }
+
+        /* Hamburger Menu */
+        .hamburger {
+            display: none;
+            flex-direction: column;
+            gap: 5px;
+            background: rgba(0, 212, 255, 0.2);
+            border: 1px solid rgba(0, 212, 255, 0.3);
+            border-radius: 8px;
+            padding: 10px;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .hamburger:hover {
+            background: rgba(0, 212, 255, 0.3);
+        }
+
+        .hamburger span {
+            width: 25px;
+            height: 3px;
+            background: #00d4ff;
+            border-radius: 3px;
+            transition: all 0.3s;
+        }
+
+        .hamburger.active span:nth-child(1) {
+            transform: rotate(45deg) translate(8px, 8px);
+        }
+
+        .hamburger.active span:nth-child(2) {
+            opacity: 0;
+        }
+
+        .hamburger.active span:nth-child(3) {
+            transform: rotate(-45deg) translate(7px, -7px);
         }
 
         /* Hero Section */
@@ -578,17 +705,16 @@
             cursor: not-allowed;
         }
 
-        /* Modal Styles */
+        /* Success Modal */
         .modal {
             display: none;
             position: fixed;
-            z-index: 2000;
-            left: 0;
             top: 0;
+            left: 0;
             width: 100%;
             height: 100%;
-            background: rgba(0, 0, 0, 0.7);
-            backdrop-filter: blur(5px);
+            background: rgba(0, 0, 0, 0.8);
+            z-index: 2000;
             align-items: center;
             justify-content: center;
         }
@@ -601,14 +727,14 @@
             background: linear-gradient(135deg, #1a2f4a, #0a1628);
             padding: 3rem;
             border-radius: 20px;
-            text-align: center;
             max-width: 500px;
+            text-align: center;
             border: 2px solid rgba(0, 212, 255, 0.3);
-            box-shadow: 0 10px 40px rgba(0, 212, 255, 0.2);
-            animation: modalSlideIn 0.4s ease-out;
+            position: relative;
+            animation: modalSlide 0.3s ease-out;
         }
 
-        @keyframes modalSlideIn {
+        @keyframes modalSlide {
             from {
                 transform: translateY(-50px);
                 opacity: 0;
@@ -620,22 +746,14 @@
         }
 
         .modal-icon {
-            width: 80px;
-            height: 80px;
-            background: linear-gradient(135deg, #00d4ff, #0099cc);
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 3rem;
-            margin: 0 auto 1.5rem;
-            color: white;
+            font-size: 4rem;
+            margin-bottom: 1rem;
         }
 
-        .modal-content h3 {
+        .modal-content h2 {
             color: #00d4ff;
             margin-bottom: 1rem;
-            font-size: 1.8rem;
+            font-size: 2rem;
         }
 
         .modal-content p {
@@ -644,21 +762,20 @@
             line-height: 1.6;
         }
 
-        .modal-button {
-            background: linear-gradient(135deg, #ff6b35, #ff8555);
+        .modal-close {
+            background: linear-gradient(135deg, #00d4ff, #0099cc);
             color: white;
             border: none;
-            padding: 1rem 2.5rem;
+            padding: 0.8rem 2rem;
             border-radius: 50px;
-            font-weight: bold;
             cursor: pointer;
-            transition: all 0.3s;
-            box-shadow: 0 4px 15px rgba(255, 107, 53, 0.3);
+            font-weight: bold;
+            font-size: 1rem;
+            transition: transform 0.3s;
         }
 
-        .modal-button:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 6px 25px rgba(255, 107, 53, 0.5);
+        .modal-close:hover {
+            transform: scale(1.05);
         }
 
         /* Form Messages */
@@ -666,101 +783,26 @@
             padding: 1rem;
             border-radius: 8px;
             margin-bottom: 1.5rem;
-            font-weight: 500;
+            text-align: center;
             transition: opacity 0.3s;
+        }
+
+        .form-message.success {
+            background: rgba(0, 212, 255, 0.2);
+            border: 1px solid rgba(0, 212, 255, 0.4);
+            color: #00d4ff;
         }
 
         .form-message.error {
             background: rgba(255, 107, 53, 0.2);
-            border: 1px solid rgba(255, 107, 53, 0.3);
-            color: #ff6b35;
+            border: 1px solid rgba(255, 107, 53, 0.4);
+            color: #ff8555;
         }
 
         .field-error {
-            color: #ff6b35;
+            color: #ff8555;
             font-size: 0.85rem;
             margin-top: 0.3rem;
-        }
-
-        /* Light Theme */
-        body.light-theme {
-            background: linear-gradient(135deg, #f0f4f8 0%, #d9e2ec 100%);
-            color: #1a2f4a;
-        }
-
-        body.light-theme header {
-            background: rgba(255, 255, 255, 0.95);
-        }
-
-        body.light-theme .nav-links a {
-            color: #1a2f4a;
-        }
-
-        body.light-theme .nav-links a:hover {
-            color: #00d4ff;
-        }
-
-        body.light-theme .hero h1 {
-            background: linear-gradient(135deg, #1a2f4a, #00d4ff);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            background-clip: text;
-        }
-
-        body.light-theme .hero p,
-        body.light-theme .section-subtitle,
-        body.light-theme .about-text {
-            color: #4a5568;
-        }
-
-        body.light-theme .service-card,
-        body.light-theme .why-item,
-        body.light-theme .portfolio-item,
-        body.light-theme .mv-card {
-            background: rgba(255, 255, 255, 0.8);
-            border: 1px solid rgba(0, 212, 255, 0.2);
-        }
-
-        body.light-theme .service-card p,
-        body.light-theme .why-text p,
-        body.light-theme .portfolio-item p,
-        body.light-theme .mv-card p {
-            color: #4a5568;
-        }
-
-        body.light-theme .about,
-        body.light-theme .why-choose,
-        body.light-theme .contact {
-            background: rgba(0, 0, 0, 0.02);
-        }
-
-        body.light-theme .contact-form {
-            background: rgba(255, 255, 255, 0.6);
-        }
-
-        body.light-theme .form-group input,
-        body.light-theme .form-group select,
-        body.light-theme .form-group textarea {
-            background: rgba(255, 255, 255, 0.9);
-            border: 1px solid rgba(0, 212, 255, 0.3);
-            color: #1a2f4a;
-        }
-
-        body.light-theme .info-card {
-            background: rgba(255, 255, 255, 0.8);
-        }
-
-        body.light-theme .info-details h4 {
-            color: #4a5568;
-        }
-
-        body.light-theme .info-details a {
-            color: #1a2f4a;
-        }
-
-        body.light-theme footer {
-            background: rgba(255, 255, 255, 0.95);
-            color: #4a5568;
         }
 
         /* Footer */
@@ -773,21 +815,74 @@
 
         /* Responsive */
         @media (max-width: 768px) {
+            .logo {
+                height: 60px;
+            }
+
+            .hamburger {
+                display: flex;
+            }
+
             .nav-links {
-                gap: 1rem;
-                font-size: 0.9rem;
+                position: fixed;
+                top: 90px;
+                left: -100%;
+                width: 100%;
+                height: calc(100vh - 90px);
+                background: rgba(10, 22, 40, 0.98);
+                backdrop-filter: blur(10px);
+                flex-direction: column;
+                gap: 0;
+                padding: 2rem 0;
+                transition: left 0.3s ease;
+                overflow-y: auto;
             }
 
-            .hero h1 {
-                font-size: 2.5rem;
+            .nav-links.active {
+                left: 0;
             }
 
-            .hero p {
+            .nav-links li {
+                width: 100%;
+                text-align: center;
+                border-bottom: 1px solid rgba(0, 212, 255, 0.1);
+            }
+
+            .nav-links a {
+                display: block;
+                padding: 1.2rem;
                 font-size: 1.1rem;
             }
 
-            .section-title {
+            body.light-theme .nav-links {
+                background: rgba(255, 255, 255, 0.98);
+            }
+
+            body.light-theme .nav-links li {
+                border-bottom: 1px solid rgba(0, 212, 255, 0.2);
+            }
+
+            .hero {
+                padding-top: 120px;
+                min-height: 90vh;
+            }
+
+            .hero h1 {
                 font-size: 2rem;
+                margin-bottom: 1rem;
+            }
+
+            .hero p {
+                font-size: 1rem;
+                margin-bottom: 2rem;
+            }
+
+            .section-title {
+                font-size: 1.8rem;
+            }
+
+            .section-subtitle {
+                font-size: 1rem;
             }
 
             .cta-buttons {
@@ -795,29 +890,73 @@
                 align-items: center;
             }
 
+            .cta-button {
+                width: 100%;
+                max-width: 300px;
+                text-align: center;
+            }
+
             .service-card, .why-item, .portfolio-item {
                 text-align: center;
             }
 
-            .logo {
-                height: 70px;
+            .theme-toggle {
+                width: 40px;
+                height: 40px;
+                font-size: 1.1rem;
+            }
+
+            .services-grid,
+            .why-grid,
+            .portfolio-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-form {
+                padding: 1.5rem;
+            }
+
+            .modal-content {
+                margin: 1rem;
+                padding: 2rem;
             }
         }
     </style>
 </head>
+
 <body>
+    <!-- Success Modal -->
+    <div class="modal" id="successModal">
+        <div class="modal-content">
+            <div class="modal-icon">✅</div>
+            <h2>Thank You!</h2>
+            <p>Your message has been sent successfully. We'll get back to you within 24 hours.</p>
+            <button class="modal-close" onclick="closeModal()">Close</button>
+        </div>
+    </div>
+
     <header>
         <nav class="container">
-            <img src="images/Bold Brand Redifined 3.png" alt="BoldBrand Logo" class="logo">
-            <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#services">Services</a></li>
-                <li><a href="#why">Why Us</a></li>
-                <li><a href="#portfolio">Portfolio</a></li>
-                <li><a href="#contact">Contact</a></li>
-                <li><button id="themeToggle" class="theme-toggle"><span id="themeIcon">🌙</span></button></li>
-            </ul>
+            <img src="images/Bold Brand Redifined 3.png" alt="BoldBrand Logo" class="logo" />
+
+            <div class="nav-right">
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#why">Why Us</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                    <span id="themeIcon">🌙</span>
+                </button>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
         </nav>
     </header>
 
@@ -907,35 +1046,35 @@
             <h2 class="section-title">Why Choose Bold Brand</h2>
             <div class="why-grid">
                 <div class="why-item">
-                    <div class="why-icon"></div>
+                    <div class="why-icon">🎯</div>
                     <div class="why-text">
                         <h4>Strategic Thinking</h4>
                         <p>Not just marketing noise — we deliver focused strategies that work</p>
                     </div>
                 </div>
                 <div class="why-item">
-                    <div class="why-icon"></div>
+                    <div class="why-icon">🚀</div>
                     <div class="why-text">
                         <h4>Creative Campaigns</h4>
                         <p>Tailored to your unique audience and brand personality</p>
                     </div>
                 </div>
                 <div class="why-item">
-                    <div class="why-icon"></div>
+                    <div class="why-icon">📊</div>
                     <div class="why-text">
                         <h4>Measurable Results</h4>
                         <p>Track your success with data and insights you can trust</p>
                     </div>
                 </div>
                 <div class="why-item">
-                    <div class="why-icon"></div>
+                    <div class="why-icon">🤝</div>
                     <div class="why-text">
                         <h4>Personalized Support</h4>
                         <p>Dedicated attention and partnership every step of the way</p>
                     </div>
                 </div>
                 <div class="why-item">
-                    <div class="why-icon"></div>
+                    <div class="why-icon">💼</div>
                     <div class="why-text">
                         <h4>Industry Experience</h4>
                         <p>Proven expertise across multiple industries and sectors</p>
@@ -1072,15 +1211,6 @@
         </div>
     </section>
 
-    <div id="successModal" class="modal">
-        <div class="modal-content">
-            <div class="modal-icon">✓</div>
-            <h3>Message Sent Successfully!</h3>
-            <p>Thank you for reaching out. We'll get back to you within 24 hours.</p>
-            <button onclick="closeModal()" class="modal-button">Close</button>
-        </div>
-    </div>
-
     <footer>
         <div class="container">
             <p>&copy; 2025 BoldBrand. All rights reserved. Empowering brands with bold strategies.</p>
@@ -1088,8 +1218,22 @@
     </footer>
 
     <script>
-        // Theme state (stored in variable instead of localStorage for Claude artifacts)
-        let isDarkTheme = true;
+        // Hamburger menu toggle
+        const hamburger = document.getElementById('hamburger');
+        const navLinks = document.getElementById('navLinks');
+
+        hamburger.addEventListener('click', () => {
+            hamburger.classList.toggle('active');
+            navLinks.classList.toggle('active');
+        });
+
+        // Close menu when clicking on a link
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                hamburger.classList.remove('active');
+                navLinks.classList.remove('active');
+            });
+        });
 
         // Smooth scrolling
         document.querySelectorAll('a[href^="#"]').forEach(anchor => {
@@ -1102,7 +1246,7 @@
             });
         });
 
-        // Header scroll effect
+        // Add scroll effect to header
         window.addEventListener('scroll', () => {
             const header = document.querySelector('header');
             const currentScroll = window.pageYOffset;
@@ -1114,19 +1258,23 @@
             }
         });
 
-        // Theme Toggle
+        // Theme Toggle Functionality (using in-memory storage only)
         const themeToggle = document.getElementById('themeToggle');
         const themeIcon = document.getElementById('themeIcon');
         const body = document.body;
 
+        // Track theme state in memory
+        let currentTheme = 'dark';
+
         themeToggle.addEventListener('click', () => {
             body.classList.toggle('light-theme');
-            isDarkTheme = !isDarkTheme;
             
-            if (!isDarkTheme) {
+            if (body.classList.contains('light-theme')) {
                 themeIcon.textContent = '☀️';
+                currentTheme = 'light';
             } else {
                 themeIcon.textContent = '🌙';
+                currentTheme = 'dark';
             }
         });
 
@@ -1148,7 +1296,7 @@
             }
         });
 
-        // Form handling
+        // Form handling with validation and feedback
         const form = document.getElementById('contactForm');
         const submitButton = form.querySelector('.submit-button');
         const originalButtonText = submitButton.textContent;
@@ -1174,9 +1322,10 @@
                 });
 
                 if (response.ok) {
+                    // Show success modal
                     showModal();
                     form.reset();
-                    // Reset field colors
+                    // Reset all field colors
                     requiredInputs.forEach(input => {
                         input.style.borderColor = 'rgba(0, 212, 255, 0.2)';
                     });
@@ -1184,8 +1333,10 @@
                     throw new Error('Form submission failed');
                 }
             } catch (error) {
+                // Error message
                 showMessage('Oops! Something went wrong. Please try again or email us directly at africaboldbrand@gmail.com', 'error');
             } finally {
+                // Re-enable button
                 submitButton.disabled = false;
                 submitButton.textContent = originalButtonText;
             }
@@ -1193,24 +1344,28 @@
 
         // Show message function
         function showMessage(message, type) {
+            // Remove existing message if any
             const existingMessage = document.querySelector('.form-message');
             if (existingMessage) {
                 existingMessage.remove();
             }
 
+            // Create message element
             const messageDiv = document.createElement('div');
             messageDiv.className = `form-message ${type}`;
             messageDiv.textContent = message;
             
+            // Insert before submit button
             submitButton.parentNode.insertBefore(messageDiv, submitButton);
 
+            // Auto-remove after 8 seconds
             setTimeout(() => {
                 messageDiv.style.opacity = '0';
                 setTimeout(() => messageDiv.remove(), 300);
             }, 8000);
         }
 
-        // Real-time validation
+        // Real-time validation feedback
         const requiredInputs = form.querySelectorAll('[required]');
         requiredInputs.forEach(input => {
             input.addEventListener('blur', function() {
